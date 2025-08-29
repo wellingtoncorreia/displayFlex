@@ -1,0 +1,47 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;/*alinha os elementos um em cada canto da página*/
+    font-size: 1.5rem;
+    background-color: #1C212C;
+    color: #ffffff;
+    padding: 30px;
+    align-items: center;/*alinha os elementos na vertical*/
+}
+
+ul{
+    display: flex; /* deixa os itens de coluna para linha*/
+     list-style: none;/*tira as bolinha da lista */
+     gap: 30px; /* espaço entre itens */
+}
+
+
+section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: cadetblue;
+}
+
+.texto{
+    padding: 30px;
+}
+
+.texto h1{
+    font-size: 5rem;
+    color: #ececf5;
+}
+
+.texto p{
+    font-size: 1.5rem;
+    color: #cfdfe3;
+}
+
+.imagem img{
+    width: 45vw;
+}
